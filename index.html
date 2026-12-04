@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanna Knyazyan · Senior Product &amp; UI/UX Designer</title>
+<meta name="description" content="Hanna Knyazyan, Senior Product & UI/UX Designer. B2B SaaS, fintech, fleet management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <p class="header__title">Senior Product &amp; UI/UX Designer</p>
+    <nav class="header__links">
+      <a class="link" href="https://www.behance.net/anna_knyazyan" target="_blank" rel="noopener">Behance</a>
+      <a class="link" href="https://www.linkedin.com/in/anna-k-7a65b2127/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn-cv" href="https://drive.google.com/uc?export=download&id=1Nh0f8trp5lLPwrNb4dR9K1NK8Rb4PIWx" target="_blank" rel="noopener">
+        Download CV
+        <img src="assets/icon-download.svg" width="14" height="14" alt="">
+      </a>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h1 class="intro__name">Hanna<br><span class="kn">Kn</span>yazyan</h1>
+    <div class="intro__text">
+      <p>Before pixels, I ask questions: what's the problem, and who has it?</p>
+      <p>Complex problems are the ones I enjoy most. Solving them keeps me growing, and seeing the solution work for real people is the best part of my job.</p>
+    </div>
+  </section>
+
+  <section class="cases" aria-label="Selected cases">
+    <a class="case" href="https://sly-burrito-347.notion.site/Wrangler-ai-3749a4848d9080858371fa6922e712df" target="_blank" rel="noopener">
+      <div class="case__cover cover--wrangler">
+        <div class="shot shot--b5w shot--s1" style="left:8.906%;top:12.857%;width:70.078%;height:73.929%"><img src="assets/wrangler-web.png" alt="Wrangler.ai fleet tracking dashboard"></div>
+        <div class="shot shot--b3w shot--s2" style="left:74.531%;top:22.857%;width:16.406%;height:54.286%"><img src="assets/wrangler-mobile.png" alt="Wrangler.ai mobile start screen"></div>
+      </div>
+      <div class="case__details">
+        <p class="case__meta">Web &amp; Mobile · FleetTech</p>
+        <h2 class="case__title">Wrangler.ai</h2>
+        <p class="case__desc">Fleet &amp; field service platform. 16 modules, research to MVP, as the sole designer.</p>
+      </div>
+    </a>
+    <a class="case" href="https://sly-burrito-347.notion.site/UNUM-Mobile-Parking-App-37b9a4848d908099a141d17e39bd1020" target="_blank" rel="noopener">
+      <div class="case__cover cover--unum">
+        <div class="shot shot--b3w shot--s3" style="left:6.405%;top:18.214%;width:18.750%;height:61.786%"><img src="assets/unum-1.png" alt="UNUM login screen"></div>
+        <div class="shot shot--b3w shot--s3" style="left:29.140%;top:27.143%;width:18.750%;height:61.786%"><img src="assets/unum-2.png" alt="UNUM start parking screen"></div>
+        <div class="shot shot--b3w shot--s3" style="left:51.874%;top:20.000%;width:18.750%;height:61.786%"><img src="assets/unum-3.png" alt="UNUM parking period screen"></div>
+        <div class="shot shot--b3w shot--s3" style="left:74.608%;top:11.071%;width:18.750%;height:61.786%"><img src="assets/unum-4.png" alt="UNUM add HC card screen"></div>
+      </div>
+      <div class="case__details">
+        <p class="case__meta">iOS &amp; Android</p>
+        <h2 class="case__title">UNUM Parking</h2>
+        <p class="case__desc">Parking app in Norway. Redesign and UI kit in 2 weeks: parking start 3.3 → 2.1 min.</p>
+      </div>
+    </a>
+    <a class="case" href="https://sly-burrito-347.notion.site/Rise-CRM-by-Aurora-3749a4848d90806383f2f8d797b7fbcf" target="_blank" rel="noopener">
+      <div class="case__cover cover--rise case__cover--r20">
+        <div class="shot shot--b5d shot--s4" style="left:14.923%;top:12.857%;width:70.312%;height:74.286%"><img src="assets/rise-web.png" alt="RISE CRM commissions setup screen"></div>
+      </div>
+      <div class="case__details">
+        <p class="case__meta">Web · FinTech</p>
+        <h2 class="case__title">RISE CRM</h2>
+        <p class="case__desc">Legacy fintech CRM. Data-heavy tables without horizontal scroll, A/B tested.</p>
+      </div>
+    </a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__col">
+      <div class="email">
+        <a class="email__address" href="mailto:papenko8291@gmail.com">papenko8291@gmail.com</a>
+        <button class="email__copy" type="button" aria-label="Copy email address" data-email="papenko8291@gmail.com">
+          <img src="assets/icon-copy.svg" width="16" height="16" alt="">
+        </button>
+      </div>
+      <p class="muted">Let's work together, say hi.</p>
+    </div>
+    <div class="footer__col footer__col--right">
+      <p class="strong">Kraków, Poland</p>
+      <p class="muted">Open to relocation within Poland.</p>
+    </div>
+  </footer>
+</div>
+
+<div class="toast" role="status" aria-live="polite">Email address copied</div>
+
+<script>
+  const btn = document.querySelector('.email__copy');
+  const toast = document.querySelector('.toast');
+  let timer;
+  function showToast() {
+    toast.classList.add('is-visible');
+    clearTimeout(timer);
+    timer = setTimeout(() => toast.classList.remove('is-visible'), 2000);
+  }
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+  }
+  btn.addEventListener('click', async () => {
+    const email = btn.dataset.email;
+    try { await navigator.clipboard.writeText(email); }
+    catch (e) { fallbackCopy(email); }
+    showToast();
+  });
+</script>
+</body>
+</html>
