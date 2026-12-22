@@ -37,7 +37,7 @@ h2{font-weight:600;font-size:clamp(32px,4.6vw,48px);line-height:1;letter-spacing
 .hd{position:fixed;inset:0 0 auto;z-index:20;background:#fff;border-bottom:1px solid var(--ln);transition:transform .45s var(--ease)}
 .hd.up{transform:translateY(-100%)}.hd:focus-within{transform:none}
 .hd .wrap{height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.logo{font:600 32px/1 Geist,sans-serif}
+.logo{display:flex;align-items:center}.logo svg{width:56px;height:32px}
 .hd nav{display:flex;align-items:center;gap:40px}
 .hd nav>a{position:relative;display:flex;align-items:center;gap:6px;padding:12px 0;color:#4e4e4d;transition:color .2s}
 .hd nav>a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
@@ -181,7 +181,7 @@ footer b{font:700 24px/1.2 Geist,sans-serif}footer ul{display:flex;gap:28px;colo
 }
 @media (max-width:960px){.step{grid-template-columns:minmax(0,1fr);gap:20px}.steps{gap:56px}.cp h3,.cp p{max-width:none}}
 @media (max-width:760px){
- .hd .wrap{height:64px}.logo{font-size:26px}
+ .hd .wrap{height:64px}.logo svg{width:49px;height:28px}
  .hero{position:relative;top:0;padding-top:92px;padding-bottom:40px}
  .intro{flex-direction:column;gap:18px;margin-bottom:28px}.pitch{text-align:left;align-items:flex-start;max-width:none}.pitch .btn{width:100%}.pitch{width:100%}
  .bar{padding:14px 14px 0;overflow-x:auto}.cnt{display:none}.tabs button{padding:0 13px;font-size:16px}
@@ -211,7 +211,7 @@ footer b{font:700 24px/1.2 Geist,sans-serif}footer ul{display:flex;gap:28px;colo
 </defs></svg>
 
 <header class="hd"><div class="wrap">
- <a class="logo" href="#top" aria-label="Adsy, home">Adsy</a>
+ <a class="logo" href="#top" aria-label="Adsy, home"><svg width="56" height="32" viewBox="0 0 56 32" fill="#112C3E" aria-hidden="true"><path d="M11.3361 16.9411L9.00721 10.6789L6.73011 16.9411H11.3361ZM17.5984 23.6173H13.8721L12.423 19.7876H5.69501L4.2976 23.6173H0.674805L7.2476 6.74561H10.8704L17.5984 23.6173Z"/><path d="M21.0145 17.2512C21.0145 18.545 21.1697 19.4766 21.5319 20.0977C22.0495 20.9257 22.7741 21.3398 23.7057 21.3398C24.4303 21.3398 25.1029 21.0292 25.6205 20.4082C26.138 19.7871 26.3969 18.8038 26.3969 17.5617C26.3969 16.1644 26.138 15.1293 25.6205 14.5082C25.1029 13.8872 24.482 13.5767 23.6539 13.5767C22.8776 13.5767 22.2565 13.8872 21.7389 14.5082C21.2732 15.1293 21.0145 16.0609 21.0145 17.2512ZM29.6573 23.6169H26.6557V21.8055C26.1381 22.4783 25.5688 23.0476 24.896 23.3582C24.2232 23.7204 23.5504 23.8757 22.8259 23.8757C21.4285 23.8757 20.2381 23.3064 19.203 22.1678C18.1679 21.0292 17.7021 19.4766 17.7021 17.4065C17.7021 15.3363 18.1679 13.7837 19.1513 12.6969C20.1346 11.61 21.3768 11.0925 22.8259 11.0925C24.1715 11.0925 25.3618 11.6618 26.3451 12.8004V6.74512H29.5538V23.6169H29.6573Z"/><path d="M31.21 20.1497L34.4705 19.6321C34.6257 20.2532 34.8845 20.719 35.2985 21.0813C35.7125 21.3918 36.3336 21.547 37.0581 21.547C37.8862 21.547 38.5073 21.3918 38.9213 21.0813C39.1801 20.8742 39.3353 20.5637 39.3353 20.2014C39.3353 19.9427 39.2836 19.7356 39.1283 19.5804C38.973 19.4251 38.6108 19.2699 38.0415 19.1664C35.4538 18.5971 33.7977 18.0795 33.0731 17.6137C32.0898 16.9409 31.624 16.0611 31.624 14.8708C31.624 13.8357 32.038 12.9041 32.8661 12.1796C33.6941 11.455 34.988 11.0928 36.7476 11.0928C38.4037 11.0928 39.6458 11.3515 40.4739 11.9208C41.302 12.4901 41.8713 13.2664 42.13 14.3532L39.0765 14.9225C38.9213 14.4568 38.7143 14.0945 38.352 13.8357C37.9897 13.5769 37.4722 13.4734 36.7994 13.4734C35.9713 13.4734 35.3503 13.5769 34.988 13.8357C34.7292 13.991 34.6257 14.198 34.6257 14.5085C34.6257 14.7155 34.7292 14.9225 34.9362 15.0778C35.2468 15.2848 36.2301 15.5953 37.938 16.0094C39.6458 16.4234 40.8879 16.8892 41.5607 17.4585C42.2335 18.0278 42.5958 18.8558 42.5958 19.8392C42.5958 20.9777 42.13 21.9093 41.1985 22.7374C40.2669 23.5654 38.8695 23.9277 37.0581 23.9277C35.402 23.9277 34.0564 23.5654 33.1249 22.8926C32.1415 22.2198 31.5205 21.2883 31.21 20.1497Z"/><path d="M43.4756 11.4033H46.8913L49.7896 20.098L52.636 11.4033H56L51.7045 23.1515L50.9281 25.2734C50.6694 25.9979 50.3589 26.5155 50.1001 26.9295C49.8413 27.2918 49.5308 27.6023 49.2203 27.8611C48.9097 28.1198 48.4957 28.2751 47.9782 28.4304C47.5124 28.5856 46.9431 28.6374 46.322 28.6374C45.701 28.6374 45.08 28.5856 44.5107 28.4304L44.2001 25.8944C44.7177 25.9979 45.1835 26.0497 45.5457 26.0497C46.322 26.0497 46.8396 25.8427 47.2019 25.3769C47.5641 24.9111 47.8229 24.3936 48.0299 23.669L43.4756 11.4033Z"/></svg></a>
  <div class="mr"><button class="btn y msu" data-t>Sign Up</button><button class="mb" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg width="24" height="24" aria-hidden="true"><use href="#bg"/></svg></button></div>
  <nav id="nav" aria-label="Main">
   <a href="#" data-t>Solutions <svg width="16" height="16" aria-hidden="true"><use href="#ch"/></svg></a><a href="#how">How It Works</a><a href="#publishers">For Publishers</a><a href="#" data-t>Blog</a><a href="#" data-t>FAQ</a>
