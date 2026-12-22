@@ -37,7 +37,7 @@ h2{font-weight:600;font-size:clamp(24px,2.8vw,40px);line-height:1.2;letter-spaci
 .hero{padding-top:36px}
 h1{font-weight:600;font-size:clamp(48px,12.8vw,184px);line-height:.94;letter-spacing:-.03em;color:var(--h);will-change:transform}
 .stage{position:relative;margin-top:100px}
-.cat{position:absolute;right:0;top:-167px;width:min(1117px,83%);z-index:2;background:#fff;border-radius:20px;box-shadow:0 30px 70px -24px rgb(25 35 80/.28);overflow:hidden;will-change:transform}
+.cat{--bleed:24px;position:absolute;right:calc(var(--bleed)*-1);top:-167px;width:calc(min(1117px,83%) + var(--bleed));padding-right:var(--bleed);border-radius:20px;z-index:2;background:#fff;border-radius:20px;box-shadow:0 30px 70px -24px rgb(25 35 80/.28);overflow:hidden;will-change:transform}
 .panel{position:relative;border-radius:48px;background:var(--b);color:#fff;padding:294px 45px 50px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
 .panel h3{font-weight:600;font-size:32px;line-height:1.2;text-transform:uppercase;margin-bottom:15px}
 .panel p{font-weight:300;color:#f9f9f9;line-height:1.2;max-width:395px;margin-bottom:24px}
@@ -137,7 +137,7 @@ footer b{font-weight:600;font-size:24px;line-height:1;text-transform:uppercase}
  .hd nav{position:absolute;inset:100% 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 24px;background:#fff;border-bottom:1px solid var(--ln);display:none}.hd.open nav{display:flex}
  .hd nav>a{padding:16px 0;font-size:20px;color:var(--ink);border-bottom:1px solid var(--ln)}.acts{margin-top:24px;gap:12px}.acts>*{flex:1}.acts .lg{display:flex;justify-content:center;align-items:center;min-height:48px;border:1px solid var(--ink);border-radius:8px}.acts .btn{min-height:48px}
  .mr{display:flex}.hd.open .mr .btn{display:none}
- .cat{position:relative;top:auto;right:auto;width:100%;margin-bottom:-80px}.stage{margin-top:40px}.panel{padding-top:120px}
+ .cat{position:relative;top:auto;right:auto;width:100%;margin-bottom:-80px;padding-right:0;border-radius:20px}.stage{margin-top:40px}.panel{padding-top:120px}
  .steps{grid-template-columns:1fr 1fr}.steps .card:last-child{grid-column:1/-1}
 }
 @media (max-width:900px){
